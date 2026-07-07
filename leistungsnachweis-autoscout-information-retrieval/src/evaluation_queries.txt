@@ -1,0 +1,124 @@
+a2092f6c-2bb5-44bb-a504-7cdb6615ad36 | ['BMW X3 X3 xDrive20i Aut.'] | [30000.0] | [67845.0]
+b2583190-a25c-4522-8c30-a4cf17c192f3 | ['BMW 840 840d xDrive'] | [69890.0] | [28274.0]
+Retrieved IDs:
+ 1. 78b798fc-e8f7-4d93-8b21-51d4ff91cf73
+ 2. 019b0039-0161-4bc6-96dd-a37c09846d69
+ 3. e1bebb99-518f-42e5-aa99-5d900a596656
+ 4. 80255d71-b7f8-48d5-bad2-6859c19d132a
+ 5. bb35dc6c-da2c-41b0-be34-fa7f2cf61f43
+ 6. 28a50ff6-0ad3-46f5-b9ed-b71afdcdfb90
+ 7. 523e2e94-4c9e-4a1a-b86f-4f715bf93e79
+ 8. fe602908-eec0-461f-be27-86bcba59ce15
+ 9. a2092f6c-2bb5-44bb-a504-7cdb6615ad36
+10. b2583190-a25c-4522-8c30-a4cf17c192f3
+============================================================
+Query: porsche leder
+10 total matching documents
+a3123d97-9f91-4c05-8009-38f1f5df15a0 | ['Porsche 992 Targa 4 GTS'] | [343216.0] | [15.0]
+236d90f5-0639-4f9e-88cc-875116000b28 | ['Porsche 991 911 Turbo Cabriolet'] | [137000.0] | [47000.0]
+d24e7381-8167-4ceb-831e-06eb1afc0453 | ['Porsche 911 997.2 Turbo S l 3.8 PDK l Cabrio l Ceramic Brakes'] | [113999.0] | [107722.0]
+cdb0e1f7-5cfc-488c-af17-86c8f3e44dd1 | ['Porsche 992 Carrera 4 GTS Cabriolet'] | [325900.0] | [15.0]
+d159076f-225e-40e9-964f-f21aa72a672d | ['Porsche 911 997.2 Turbo S l 3.8 PDK l Cabrio l Ceramic Brakes'] | [113999.0] | [107722.0]
+7b9da482-ca7b-4373-87ac-55a14b02ab39 | ['Porsche 911 Turbo S Coupé *Lift*Burmester*Erstlack*Perfekt*'] | [189900.0] | [35000.0]
+16e2fdcd-9232-4708-a0a5-4c5f918d887f | ['Porsche 992 GT3 Touring PDK PCCB PTS Blackolive Pepita'] | [211000.0] | [32340.0]
+52423649-1871-4c88-9d03-1747d5791b8d | ['Porsche 992 911 Carrera GTS BOSE*HA-LENKUNG*CARBON*VIEW*LIFTSY'] | [149790.0] | [24900.0]
+c82c70ed-1754-41e7-838c-11fb76dd9cbf | ['Porsche 992 Speedster'] | [344900.0] | [22729.0]
+d64285b8-390e-4ac8-82f7-4e6dce7b6597 | ['Porsche 911 997 Turbo Coupe'] | [109900.0] | [76500.0]
+Retrieved IDs:
+ 1. a3123d97-9f91-4c05-8009-38f1f5df15a0
+ 2. 236d90f5-0639-4f9e-88cc-875116000b28
+ 3. d24e7381-8167-4ceb-831e-06eb1afc0453
+ 4. cdb0e1f7-5cfc-488c-af17-86c8f3e44dd1
+ 5. d159076f-225e-40e9-964f-f21aa72a672d
+ 6. 7b9da482-ca7b-4373-87ac-55a14b02ab39
+ 7. 16e2fdcd-9232-4708-a0a5-4c5f918d887f
+ 8. 52423649-1871-4c88-9d03-1747d5791b8d
+ 9. c82c70ed-1754-41e7-838c-11fb76dd9cbf
+10. d64285b8-390e-4ac8-82f7-4e6dce7b6597
+============================================================
+Query: diesel kombi
+10 total matching documents
+de379ca2-3612-41fd-8388-23238814a563 | ['BMW 318 Diesel 318d Touring Modern Line Tüv 05.2026'] | [6990.0] | [225000.0]
+47d4f6f9-b2eb-4c6e-be5d-2ccab8108ca7 | ['Audi A4 Avant 40 TDI S-tronic'] | [35500.0] | [72000.0]
+3455b144-ac10-4853-8c8c-a8f19a628cba | ['Audi A4 Avant 40 TDI S tronic'] | [28800.0] | [123000.0]
+17fd279f-3693-4531-aaad-3772e950a552 | ['Volvo V50 V50 2.0D Edition II'] | [2250.0] | [243500.0]
+e6f98224-69b1-46e7-b01b-9b617cf4d497 | ['BMW 520 Baureihe 5 Touring 520 d /LED / Navi'] | [21490.0] | [114000.0]
+a115dab1-b617-4c6e-90b4-dbb695886f3a | ['BMW 320 E91 320d Touring | Vollausgestattet | Traumhistori'] | [8500.0] | [289000.0]
+1702fa5c-888b-4817-a24a-0da8d8a2f9c0 | ['Audi A4 Avant 40 TDI S line'] | [25990.0] | [90900.0]
+c7826fa3-862e-419e-a15f-06ac9f0f020b | ['BMW 318 318d touring Österreich-Paket Österreic'] | [2900.0] | [180000.0]
+67523491-2011-4e87-b430-2f7380239ef2 | ['BMW 520 BMW 5er-Reihe 520d M-Sport 48V Kombi / Family Van'] | [26000.0] | [140000.0]
+512d7ff4-0160-4951-8b82-8430a9c78a6e | ['Hyundai i30 i30cw 1.6 CRDi Fifa World Cup Edition'] | [5999.0] | [180000.0]
+Retrieved IDs:
+ 1. de379ca2-3612-41fd-8388-23238814a563
+ 2. 47d4f6f9-b2eb-4c6e-be5d-2ccab8108ca7
+ 3. 3455b144-ac10-4853-8c8c-a8f19a628cba
+ 4. 17fd279f-3693-4531-aaad-3772e950a552
+ 5. e6f98224-69b1-46e7-b01b-9b617cf4d497
+ 6. a115dab1-b617-4c6e-90b4-dbb695886f3a
+ 7. 1702fa5c-888b-4817-a24a-0da8d8a2f9c0
+ 8. c7826fa3-862e-419e-a15f-06ac9f0f020b
+ 9. 67523491-2011-4e87-b430-2f7380239ef2
+10. 512d7ff4-0160-4951-8b82-8430a9c78a6e
+============================================================
+Query: audi suv
+10 total matching documents
+e35fb550-53df-43d0-9f90-448db880cca2 | ['Audi Q5 40 2.0 tdi S line Plus quattro 190cv s-tronic my20'] | [33000.0] | [91500.0]
+e18fd922-1046-4fd0-9375-8fc5fe82cb06 | ['Audi SQ8 SQ8 4.0 V8 tdi mhev quattro tiptronic'] | [66000.0] | [76000.0]
+af876435-04f0-4e50-9cef-88c0dcbcd140 | ['Audi e-tron e-tron quattro S ed 95'] | [35000.0] | [139176.0]
+e57836ed-4e61-4912-b95a-6723f45aeec7 | ['Audi SQ5 3.0 TDI quattro+Audi ATM 67 TKM+B&O+AHK+LED'] | [37800.0] | [89900.0]
+e6a6d43b-a9c3-434f-9833-fcd50401d8e9 | ['Audi Q3 Q3 35 1.5 tfsi S line edition s-tronic'] | [33000.0] | [100000.0]
+06b2b9d4-22d5-455b-af5b-1f2f42045e06 | ['Audi Q3 sport ba40 2.0 tdi Business quattro 190cv s-tronic'] | [36500.0] | [63000.0]
+0a16d3c7-f93b-4a73-ad1e-7a91fb1491e5 | ['Audi Q5 35 TDi Business S-Line/12 MOIS DE GARANTIE'] | [30490.0] | [115000.0]
+05021c1b-ef9d-4b2c-919c-66f97fce979a | ['Audi Q3 Audi Q3 S line 35 TFSI 110(150) kW(pk) 6 versnellingen'] | [27950.0] | [33706.0]
+2a4d688d-a152-4171-8a21-2a007b6af1f3 | ['Audi e-tron SB 55 quattro 95kWh Business'] | [25500.0] | [94000.0]
+d5e994ab-a78b-4915-bb79-e8cc23610ba1 | ['Audi e-tron 55 quattro 95kWh'] | [25500.0] | [94000.0]
+Retrieved IDs:
+ 1. e35fb550-53df-43d0-9f90-448db880cca2
+ 2. e18fd922-1046-4fd0-9375-8fc5fe82cb06
+ 3. af876435-04f0-4e50-9cef-88c0dcbcd140
+ 4. e57836ed-4e61-4912-b95a-6723f45aeec7
+ 5. e6a6d43b-a9c3-434f-9833-fcd50401d8e9
+ 6. 06b2b9d4-22d5-455b-af5b-1f2f42045e06
+ 7. 0a16d3c7-f93b-4a73-ad1e-7a91fb1491e5
+ 8. 05021c1b-ef9d-4b2c-919c-66f97fce979a
+ 9. 2a4d688d-a152-4171-8a21-2a007b6af1f3
+10. d5e994ab-a78b-4915-bb79-e8cc23610ba1
+============================================================
+Query: elektro auto
+10 total matching documents
+a46b559b-1dcb-4f35-b3e8-e36bb910e335 | ['BYD Dolphin Design'] | [29990.0] | [12925.0]
+00750172-96d0-4c46-b0c3-b5d012bbf732 | ['BYD Atto 2 Boost'] | [32730.0] | [10.0]
+e96c3d2a-2e16-46e0-b859-81ed79d8bba3 | ['BYD Atto 2 Boost MY2025'] | [29990.0] | [500.0]
+a3411249-4a7e-4297-bf94-2104bea50d65 | ['Alfa Romeo Junior Elettrica Batterie 54kWh Speciale'] | [34900.0] | [3926.0]
+b61ac943-51cd-430a-8f73-39e5c61d0025 | ['Volvo V60 V60 B4 (P) Inscription GeartronicInscription'] | [28990.0] | [58500.0]
+f19b65a2-7734-4c11-be57-eaf3f0620dfa | ['BMW X3 xDrive30e PHEV Aut. Winterreifen neu!!!'] | [42500.0] | [40406.0]
+99a4b643-9946-42c1-b04e-d97d288dc3c3 | ['Porsche Cayenne Cayenne S E-Hybrid Platinum Edition'] | [35000.0] | [166194.0]
+164f7eab-05ba-4212-9ab4-1584d27c6caa | ['Hyundai IONIQ 9 Allradantrieb'] | [81190.0] | [50.0]
+bb9d3971-1f1f-4f16-a7d8-0984a265498e | ['Audi Q3 35 TFSI Aut. Advanced *LED*AHK*Shz.*'] | [28890.0] | [54661.0]
+aebedc1f-ebff-4e25-9b21-a1c16ffc0991 | ['Suzuki SX4 S-Cross SX4 S-Cross 1.6 DDiS 4x4 Comfort+'] | [11250.0] | [115000.0]
+Retrieved IDs:
+ 1. a46b559b-1dcb-4f35-b3e8-e36bb910e335
+ 2. 00750172-96d0-4c46-b0c3-b5d012bbf732
+ 3. e96c3d2a-2e16-46e0-b859-81ed79d8bba3
+ 4. a3411249-4a7e-4297-bf94-2104bea50d65
+ 5. b61ac943-51cd-430a-8f73-39e5c61d0025
+ 6. f19b65a2-7734-4c11-be57-eaf3f0620dfa
+ 7. 99a4b643-9946-42c1-b04e-d97d288dc3c3
+ 8. 164f7eab-05ba-4212-9ab4-1584d27c6caa
+ 9. bb9d3971-1f1f-4f16-a7d8-0984a265498e
+10. aebedc1f-ebff-4e25-9b21-a1c16ffc0991
+
+============================================================
+GESAMTRESULTATE
+============================================================
+bmw automatik        P@10=1.000  R@10=1.000  F1=1.000  AP=1.000
+porsche leder        P@10=1.000  R@10=1.000  F1=1.000  AP=1.000
+diesel kombi         P@10=0.800  R@10=1.000  F1=0.889  AP=0.907
+audi suv             P@10=1.000  R@10=1.000  F1=1.000  AP=1.000
+elektro auto         P@10=0.700  R@10=1.000  F1=0.824  AP=0.938
+
+DURCHSCHNITT
+Precision@10: 0.900
+Recall@10:    1.000
+F1@10:        0.942
+MAP:          0.969
